@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold waveform bars in acid lime -->
+    <path
+        android:fillColor="#D8F06F"
+        android:pathData="M28,44h7v16h-7zM39,34h7v34h-7zM50,24h8v46h-8zM62,36h7v30h-7zM73,44h7v16h-7z" />
+    <!-- Deep pine accent bar cutting across the lime ribbon -->
+    <path
+        android:fillColor="#001713"
+        android:pathData="M30,86h48v4h-48z" />
+</vector>

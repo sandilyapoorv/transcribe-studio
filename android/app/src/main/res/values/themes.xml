@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.TranscribeStudio" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#001713</item>
+        <item name="android:statusBarColor">#001713</item>
+        <item name="android:navigationBarColor">#001713</item>
+    </style>
+</resources>
